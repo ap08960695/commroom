@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Commroom
+Comment=Foreman room for supervised bots
+Exec=commroom
+Icon=commroom
+Terminal=false
+Categories=Network;Chat;
+StartupWMClass=io.github.ap08960695.commroom

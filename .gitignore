@@ -1,0 +1,8 @@
+target/
+vendor/
+dist/
+.lane-prompt.txt
+lane.run.*
+tools-dl/
+.claude/
+dist-extra/
